@@ -1,3 +1,5 @@
+
+
 # Imagine How to Change: Explicit Procedure Modeling for Change Captioning
 
 <div align="center">
@@ -118,7 +120,7 @@ The corresponding checkpoints can be found on Hugging Face and Netdisk.
 
 ## 📊 Evaluation
 
-Download [densevid_eval](https://github.com/jamespark3922/densevid_eval) from Hugging Face or Netdisk, and place it to the repository directory. Run the following scripts to evaluate the models:
+Download [densevid_eval](https://github.com/jamespark3922/densevid_eval) from Hugging Face or Netdisk, and place it to the repository directory. Before running, update the placeholder `resume_path` in each evaluation script to the path of the downloaded checkpoint. Run the following scripts to evaluate the models:
 
 ```bash
 # CLEVR
